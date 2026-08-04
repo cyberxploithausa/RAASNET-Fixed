@@ -521,20 +521,25 @@ tar
 tar.gz
 rar''')
 
-        self.options['msg'].set('''An kama kwamfutarka!
+        self.options['msg'].set(''' !!! ATTENTION !!! ATTENTION !!!
+=== What happened to your files? ===
+All your important files, documents, photos, and databases have been encrypted with a strong military-grade algorithm (RSA-2048 / AES-128).
+You cannot open them, modify them, or restore them without our unique decryption key. 
+Attempts to recover your files using third-party software will destroy them permanently.
 
-An kama kwamfutarka da **DemonWare Ransomware**
+=== How to get your files back? ===
+You need to buy the decryption tool from us. To do this, follow these steps:
+Download and install the Tor Browser from: https://torproject.org
+Open your Tor Browser and go to our payment page: http://cryptedexampleonionaddress.onion
+Enter your unique Personal ID: A1B2C3D4E5F67890
+Follow the instructions to pay the ransom amount of 0.05 BTC (Bitcoin).
 
-Dukkan files dinka sun kasance an kulle su kuma ba za ka iya budewa ba. Kada ka firgita muna da makullin da zai bude su.
+=== Important Conditions ===
+Payment must be made within 72 hours, or the price will double.
+If payment is not made within 7 days, your decryption key will be permanently deleted, 
+and your files will remain locked forever.
 
- Idan kana so ka dawo da files dinka:
-1. Ka shiga wannan shafin: https://cyberxploithausa.github.io
-2. Ka nemo IP dinka ko sunan kwamfutarka.
-3. Za ka sami hanyar da za ka bi domin dawo da makullin.
-
- Idan ba ka bi matakan da muka bayyana ba, za mu share files dinka na dindindin.
-
-Ka tuna: Wannan baiwa ce  mun yi hakan domin ilmantarwa. Ka kasance mai tsaro a duniyar intanet
+After payment, send confirmation to our support email, and you will receive the decryption software immediately.
 
 **CyberXploit Hausa Ransomware Lab**
 
